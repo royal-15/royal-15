@@ -5,7 +5,7 @@ I build Android and desktop software, with most of my current work focused on **
 ## Main projects
 
 - [**ZenRoutine**](https://github.com/royal-15/ZenRoutine-Releases) — My primary project: a local-first Android app for routines, tasks, finances, block notes, and reminders, with local backups. [Latest release](https://github.com/royal-15/ZenRoutine-Releases/releases/latest).
-- [**Muzic-Desktop**](https://github.com/royal-15/Muzic-Desktop) — A PySide6 desktop app for YouTube audio downloads from videos, playlists, searches, and text-file batches, with queued parallel downloads and output-format controls.
+- [**Muzic-Desktop**](https://github.com/royal-15/Muzic-Desktop) — A PySide6 desktop app for YouTube audio downloads from videos, playlists, searches, and text-file batches, with queued parallel downloads and output-format controls. [Latest release](https://github.com/royal-15/Muzic-Desktop/releases/latest).
 
 ## More
 
